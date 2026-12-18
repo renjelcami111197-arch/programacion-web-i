@@ -1,0 +1,1 @@
+Coloca aquí las fotos de este puesto. Usa el nombre de archivo indicado en src/data/don-byte.js o cambia el campo imagen.

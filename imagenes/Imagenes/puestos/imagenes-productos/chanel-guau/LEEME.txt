@@ -1,0 +1,1 @@
+Coloca aquí producto-01.jpg hasta producto-12.jpg. Consulta src/data/ropa.js o src/data/tenis.js para el orden exacto.
