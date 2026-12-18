@@ -1,0 +1,1334 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.puesto-andino {
+  background: #120e1c;
+  color: #f8f5ff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* FRANJA SUPERIOR */
+.franja-aguayo {
+  background: #facc15;
+  color: #120e1c;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 0.55rem 5%;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* GUARDA GEOMÉTRICA ESTILO AGUAYO / CHOLET */
+.guarda-andina {
+  height: 14px;
+  background-color: #1d162e;
+  background-image:
+    linear-gradient(135deg, #ec4899 25%, transparent 25%),
+    linear-gradient(225deg, #06b6d4 25%, transparent 25%),
+    linear-gradient(45deg, #facc15 25%, transparent 25%),
+    linear-gradient(315deg, #a855f7 25%, #1d162e 25%);
+  background-position: 14px 0, 14px 0, 0 0, 0 0;
+  background-size: 28px 14px;
+  background-repeat: repeat-x;
+}
+
+/* PORTADA */
+.portada-cholet {
+  padding: 2.3rem 5% 2.3rem;
+  border-bottom: 3px solid #ec4899;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(236, 72, 153, 0.22), transparent 45%),
+    radial-gradient(circle at 15% 85%, rgba(6, 182, 212, 0.16), transparent 50%);
+}
+
+.barra-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.menu-sectores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.menu-sectores a {
+  padding: 0.48rem 0.9rem;
+  border: 1px solid #22d3ee;
+  background: rgba(34, 211, 238, 0.1);
+  color: #67e8f9;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.menu-sectores a:hover {
+  background: #22d3ee;
+  color: #120e1c;
+}
+
+.btn-bolsa,
+.btn-llevar,
+.btn-limpiar,
+.btn-filtro {
+  cursor: pointer;
+  font-family: 'Chakra Petch', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.btn-bolsa {
+  padding: 0.55rem 1rem;
+  background: #facc15;
+  color: #120e1c;
+  border: 2px solid #ec4899;
+  font-size: 0.78rem;
+}
+
+.etiqueta-alta {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #facc15;
+  margin-bottom: 0.7rem;
+}
+
+.portada-cholet h1 {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: clamp(2.2rem, 5.8vw, 4.1rem);
+  line-height: 1.03;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+.portada-cholet h1 span {
+  color: #ec4899;
+}
+
+.intro-picante {
+  max-width: 670px;
+  color: #d6cfe6;
+  font-size: 0.96rem;
+  margin-bottom: 1.5rem;
+}
+
+/* BARRA DE FILTROS */
+.barra-filtros {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(255, 255, 255, 0.18);
+}
+
+.label-filtro {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #facc15;
+  margin-right: 0.3rem;
+}
+
+.btn-filtro {
+  padding: 0.42rem 0.85rem;
+  background: #1d162e;
+  color: #e6dff5;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 0.72rem;
+}
+
+.btn-filtro:hover,
+.btn-filtro.activo {
+  background: #ec4899;
+  color: #ffffff;
+  border-color: #ec4899;
+}
+
+/* SECCIONES */
+.contenedor-feria {
+  padding: 0 5% 3.2rem;
+}
+
+.bloque-puesto {
+  padding-top: 2.8rem;
+}
+
+.titulo-bloque {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 2px dashed rgba(250, 204, 21, 0.4);
+  margin-bottom: 1.4rem;
+}
+
+.badge-andino {
+  background: #ec4899;
+  color: #ffffff;
+  font-family: 'Chakra Petch', sans-serif;
+  padding: 0.28rem 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.titulo-bloque h2 {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+  text-transform: uppercase;
+  color: #fde047;
+}
+
+.malla-figuras {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+}
+
+.tarjeta-figura {
+  position: relative;
+  background: #1d162e;
+  border: 2px solid rgba(255, 255, 255, 0.14);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-figura.oculta-filtro {
+  display: none;
+}
+
+.tarjeta-figura.destacada {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(#1d162e, #1d162e) padding-box,
+    linear-gradient(120deg, #facc15, #ec4899, #06b6d4, #a855f7) border-box;
+}
+
+.cartel-feria {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  background: #facc15;
+  color: #120e1c;
+  font-family: 'Chakra Petch', sans-serif;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border: 1px solid #120e1c;
+  transform: rotate(2deg);
+  z-index: 2;
+}
+
+.lienzo-svg {
+  height: 255px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  margin-bottom: 0.9rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #120e1c;
+}
+
+.lienzo-svg img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.tag-pieza {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #22d3ee;
+  margin-bottom: 0.3rem;
+}
+
+.tarjeta-figura h3 {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 1.18rem;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 0.45rem;
+}
+
+.tarjeta-figura p {
+  font-size: 0.89rem;
+  color: #cfc7de;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.pie-tarjeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.65rem;
+  border-top: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.pie-tarjeta strong {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 1.25rem;
+  color: #facc15;
+}
+
+.pie-tarjeta span {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #f472b6;
+}
+
+.btn-llevar {
+  margin-top: 0.85rem;
+  padding: 0.65rem 0.9rem;
+  background: #f97316;
+  color: #120e1c;
+  border: none;
+  font-size: 0.76rem;
+}
+
+.btn-llevar:hover {
+  background: #fb923c;
+}
+
+/* PANEL BOLSA */
+.panel-bolsa {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(360px, 100vw);
+  height: 100vh;
+  background: #1d162e;
+  border-left: 3px solid #facc15;
+  padding: 1.2rem;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-bolsa.oculto {
+  display: none;
+}
+
+.cabecera-bolsa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.btn-x {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 0.25rem 0.55rem;
+  cursor: pointer;
+}
+
+.lista-bolsa {
+  list-style: none;
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.8rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.item-bolsa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem;
+  background: #120e1c;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.item-bolsa strong {
+  display: block;
+  font-size: 0.88rem;
+}
+
+.item-bolsa span {
+  font-size: 0.8rem;
+  color: #facc15;
+}
+
+.btn-quitar-item {
+  background: transparent;
+  color: #fda4af;
+  border: 1px solid rgba(244, 63, 94, 0.5);
+  padding: 0.25rem 0.5rem;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.vacio-msg {
+  color: #b4acc4;
+  font-size: 0.88rem;
+}
+
+.pie-bolsa {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  padding-top: 0.9rem;
+}
+
+.fila-total {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+}
+
+.btn-limpiar {
+  width: 100%;
+  padding: 0.55rem;
+  background: transparent;
+  color: #f8f5ff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.74rem;
+}
+
+/* PIE */
+.pie-andino {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.3rem 5% 2.3rem;
+  border-top: 2px solid #06b6d4;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #b4acc4;
+}
+
+@media (max-width: 760px) {
+  .malla-figuras {
+    grid-template-columns: 1fr;
+  }
+}
+/* Diseño común: portada y nueve puestos */
+ 
+/* ==========================================
+   1. VARIABLES Y CONFIGURACIÓN GENERAL
+   ========================================== */
+ 
+:root {
+    color-scheme: dark;
+    --fondo: #120e1c;
+    --panel: #1d162e;
+    --rosa: #ec4899;
+    --amarillo: #facc15;
+    --naranja: #f97316;
+    --cyan: #22d3ee;
+}
+ 
+body.puesto-andino {
+    min-height: 100vh;
+    font-size: 16px;
+}
+ 
+ 
+/* ==========================================
+   2. WIPHALA Y DECORACIÓN
+   ========================================== */
+ 
+.wiphala {
+    height: 5px;
+    background: linear-gradient(
+        90deg,
+        #ef4444,
+        #f97316,
+        #facc15,
+        #22c55e,
+        #06b6d4,
+        #2563eb,
+        #fff,
+        #a855f7
+    );
+}
+ 
+.franja-aguayo {
+    font-size: .77rem;
+}
+ 
+ 
+/* ==========================================
+   3. ENCABEZADO Y PORTADA
+   ========================================== */
+ 
+.portada-cholet {
+    padding: 2.5rem 5% 2.8rem;
+}
+ 
+.barra-superior {
+    margin-bottom: 2rem;
+}
+ 
+.volver {
+    display: inline-block;
+    padding: .55rem 1rem;
+    border: 1px solid #22d3ee;
+    color: #67e8f9;
+    background: #22d3ee13;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    font-size: .85rem;
+}
+ 
+.volver:hover {
+    background: #22d3ee;
+    color: #120e1c;
+}
+ 
+.portada-cholet h1 {
+    font-size: clamp(2.2rem, 5.4vw, 4.5rem);
+}
+ 
+.intro-picante {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+ 
+ 
+/* ==========================================
+   4. ENCABEZADO DE LAS TIENDAS
+   ========================================== */
+ 
+.hero-tienda {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(200px, 1fr);
+    align-items: center;
+    gap: 2rem;
+}
+ 
+.hero-foto {
+    width: 100%;
+    height: clamp(190px, 22vw, 300px);
+    object-fit: cover;
+    border: 1px solid #ffffff28;
+}
+ 
+.contador-catalogo {
+    font-size: .8rem;
+    color: #facc15;
+    margin-top: 1.1rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+}
+ 
+ 
+/* ==========================================
+   5. CATÁLOGO Y TARJETAS DE PRODUCTOS
+   ========================================== */
+ 
+.malla-figuras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+ 
+.tarjeta-figura {
+    padding: 1.15rem;
+    min-width: 0;
+}
+ 
+.lienzo-svg {
+    height: clamp(230px, 21vw, 340px);
+}
+ 
+.tarjeta-figura h3 {
+    font-size: 1.22rem;
+}
+ 
+.tarjeta-figura p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+ 
+.btn-llevar {
+    font-size: .85rem;
+    min-height: 44px;
+}
+ 
+.pie-tarjeta strong {
+    font-size: 1.4rem;
+}
+ 
+ 
+/* ==========================================
+   6. PRODUCTOS SIN IMAGEN
+   ========================================== */
+ 
+.sin-foto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(
+        ellipse at center,
+        #272038,
+        #120e1c 78%
+    );
+    color: #bbb1cd;
+    text-align: center;
+    padding: 1rem;
+}
+ 
+.sin-foto svg {
+    width: 68px;
+    height: 68px;
+    opacity: .65;
+}
+ 
+.sin-foto strong {
+    font-family: 'Chakra Petch', sans-serif;
+    color: #facc15;
+}
+ 
+.sin-foto small {
+    color: #cfc7de;
+    overflow-wrap: anywhere;
+    font-size: .76rem;
+}
+ 
+.sin-foto[hidden] {
+    display: none;
+}
+ 
+ 
+/* ==========================================
+   7. AVISOS Y PIE DE PÁGINA
+   ========================================== */
+ 
+.aviso {
+    color: #bdb3ce;
+    font-size: .82rem;
+    margin: 1.5rem 0;
+    line-height: 1.5;
+}
+ 
+footer {
+    padding: 1.5rem 5%;
+    text-align: center;
+    border-top: 1px solid #ffffff25;
+    color: #bdb3ce;
+    font-size: .85rem;
+}
+ 
+ 
+/* ==========================================
+   8. ACCESIBILIDAD
+   ========================================== */
+ 
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #22d3ee;
+    outline-offset: 4px;
+}
+ 
+ 
+/* ==========================================
+   9. CARRITO DE COMPRAS
+   ========================================== */
+ 
+/* Ventana emergente */
+ 
+dialog {
+    width: min(92vw, 530px);
+    max-height: 90vh;
+    margin: auto;
+    padding: 1.5rem;
+    background: #1d162e;
+    color: #f8f5ff;
+    border: 2px solid #ec4899;
+    overflow: auto;
+}
+ 
+/* Fondo detrás del carrito */
+ 
+dialog::backdrop {
+    background: #090710c9;
+}
+ 
+/* Encabezado del carrito */
+ 
+.modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+ 
+.modal-head h2 {
+    font-family: 'Chakra Petch', sans-serif;
+    color: #fde047;
+}
+ 
+/* Botones del carrito */
+ 
+.modal-head button,
+#vaciar,
+.quitar {
+    background: #120e1c;
+    color: #fff;
+    border: 1px solid #ffffff45;
+    padding: .65rem;
+    cursor: pointer;
+}
+ 
+/* Filas de productos seleccionados */
+ 
+.linea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 1px dashed #ffffff35;
+    padding: 1rem 0;
+}
+ 
+.linea small {
+    display: block;
+    color: #facc15;
+    margin-top: .3rem;
+}
+ 
+/* Precio total */
+ 
+.total {
+    text-align: right;
+    margin: 1rem 0;
+    color: #facc15;
+    font-size: 1.25rem;
+}
+ 
+/* Mensaje de producto añadido */
+ 
+#mensaje {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 60;
+    background: #facc15;
+    color: #120e1c;
+    padding: 1rem;
+    font-weight: 700;
+}
+ 
+#mensaje:empty {
+    display: none;
+}
+ 
+/* Deshabilitar el botón de vaciar */
+ 
+#vaciar:disabled {
+    opacity: .5;
+    cursor: default;
+}
+ 
+ 
+/* ==========================================
+   10. SLIDER DE LAS TIENDAS
+   ========================================== */
+ 
+/* Introducción de la página principal */
+ 
+.portada-inicio .intro-picante {
+    max-width: 850px;
+}
+ 
+/* Separación entre sectores */
+ 
+.fila-tiendas {
+    padding-top: 2.8rem;
+}
+ 
+/* Contenedor principal del slider */
+ 
+.categorias {
+    display: flex;
+    gap: 14px;
+    height: clamp(300px, 44vh, 480px);
+}
+ 
+/* Tarjetas individuales del slider */
+ 
+.categoria {
+    position: relative;
+    display: block;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    isolation: isolate;
+    border: 2px solid #ffffff26;
+    background: #1d162e;
+    transition: flex .5s ease, border-color .3s ease;
+    color: white;
+}
+ 
+/* Imágenes de las tiendas */
+ 
+.categoria img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+ 
+/* Degradado oscuro sobre las imágenes */
+ 
+.categoria:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        0deg,
+        #120e1c 0%,
+        #120e1c80 27%,
+        transparent 78%
+    );
+}
+ 
+/* Contenido de las tarjetas */
+ 
+.contenido {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.15rem;
+}
+ 
+/* Título de las tiendas */
+ 
+.contenido h3 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: clamp(1.05rem, 2vw, 1.7rem);
+    text-transform: uppercase;
+    color: white;
+}
+ 
+/* Descripción de las tiendas */
+ 
+.contenido p {
+    font-size: .94rem;
+    line-height: 1.45;
+    color: #e0d7ed;
+    margin: .5rem 0;
+}
+ 
+/* Texto para ingresar a la tienda */
+ 
+.entrar {
+    font-size: .82rem;
+    letter-spacing: .06em;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #facc15;
+}
+ 
+ 
+
+ 
+/* Expandir Slider */
+ 
+.categoria:hover,
+.categoria:focus-visible {
+    flex: 4;
+    border-color: #ec4899;
+}
+ 
+/* Cambiar el color del título */
+ 
+.categoria:hover .contenido h3,
+.categoria:focus-visible .contenido h3 {
+    color: #fde047;
+}
+ 
+/* Ocultar inicialmente las descripciones */
+ 
+.categoria .contenido p,
+.categoria .entrar {
+    display: none;
+}
+ 
+/* Mostrar contenido al expandir la tarjeta */
+ 
+.categoria:hover .contenido p,
+.categoria:focus-visible .contenido p,
+.categoria:hover .entrar,
+.categoria:focus-visible .entrar {
+    display: block;
+}
+ 
+/* Resaltar la tarjeta seleccionada */
+ 
+.categoria:hover,
+.categoria:focus-visible {
+    box-shadow: 0 0 0 1px #facc15;
+}
+ 
+/* Subtítulos de los sectores */
+ 
+.fila-subtitulo {
+    color: #cfc7de;
+    margin: -.5rem 0 1rem;
+}
+ 
+ 
+
+ 
+@media (max-width: 800px) {
+    .hero-tienda {
+        grid-template-columns: 1fr;
+    }
+ 
+    .hero-foto {
+        height: 220px;
+    }
+ 
+    .malla-figuras {
+        grid-template-columns: 1fr;
+    }
+ 
+    .categorias {
+        display: grid;
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+ 
+    .categoria {
+        min-height: 260px;
+    }
+ 
+    .categoria .contenido p,
+    .categoria .entrar {
+        display: block;
+    }
+ 
+    .contenido h3 {
+        font-size: 1.4rem;
+    }
+ 
+    .lienzo-svg {
+        height: 260px;
+    }
+ 
+    .franja-aguayo span:last-child {
+        display: none;
+    }
+}
+ 
+ 
+@media (prefers-reduced-motion: reduce) {
+    .categoria {
+        transition: none;
+    }
+ 
+    html {
+        scroll-behavior: auto;
+    }
+}
+ 
+
+/* ==========================================
+   14. FONDOS TEMÁTICOS DE LOS 15 PUESTOS
+   Cambia las variables de cada puesto para personalizar sus colores.
+   ========================================== */
+
+[data-puesto="dona-karma"] {
+    --puesto-fondo: #170f26;
+    --puesto-panel: #2c2040;
+    --puesto-acento: #e2b7ff;
+    --puesto-secundario: #a78bfa;
+    --puesto-foto: #21172f;
+}
+
+[data-puesto="velas"] {
+    --puesto-fondo: #251411;
+    --puesto-panel: #40231e;
+    --puesto-acento: #ffd09a;
+    --puesto-secundario: #fb923c;
+    --puesto-foto: #2e1b16;
+}
+
+[data-puesto="inciensos"] {
+    --puesto-fondo: #10221c;
+    --puesto-panel: #1e382c;
+    --puesto-acento: #c2e5a0;
+    --puesto-secundario: #6ee7b7;
+    --puesto-foto: #172c24;
+}
+
+[data-puesto="goku"] {
+    --puesto-fondo: #21160f;
+    --puesto-panel: #3c2618;
+    --puesto-acento: #ffd166;
+    --puesto-secundario: #fb923c;
+    --puesto-foto: #2c1e14;
+}
+
+[data-puesto="funko"] {
+    --puesto-fondo: #201326;
+    --puesto-panel: #382340;
+    --puesto-acento: #f3a8e6;
+    --puesto-secundario: #b9a0fa;
+    --puesto-foto: #2b1d34;
+}
+
+[data-puesto="woody"] {
+    --puesto-fondo: #241b13;
+    --puesto-panel: #3d2e20;
+    --puesto-acento: #f8d18d;
+    --puesto-secundario: #9ed4ff;
+    --puesto-foto: #2c231b;
+}
+
+[data-puesto="don-byte"] {
+    --puesto-fondo: #101e2d;
+    --puesto-panel: #1d3448;
+    --puesto-acento: #9de9ff;
+    --puesto-secundario: #60a5fa;
+    --puesto-foto: #142739;
+}
+
+[data-puesto="caserito-usb"] {
+    --puesto-fondo: #102427;
+    --puesto-panel: #1b3b40;
+    --puesto-acento: #8cf1e4;
+    --puesto-secundario: #67e8f9;
+    --puesto-foto: #153135;
+}
+
+[data-puesto="pc-prende"] {
+    --puesto-fondo: #141a2d;
+    --puesto-panel: #28324a;
+    --puesto-acento: #c4d5ff;
+    --puesto-secundario: #a5b4fc;
+    --puesto-foto: #1c2438;
+}
+
+[data-puesto="gucci-16"] {
+    --puesto-fondo: #211d19;
+    --puesto-panel: #37312a;
+    --puesto-acento: #f5d7a1;
+    --puesto-secundario: #d9b77b;
+    --puesto-foto: #2b2721;
+}
+
+[data-puesto="ropa-quincena"] {
+    --puesto-fondo: #17251e;
+    --puesto-panel: #293c31;
+    --puesto-acento: #c8eab1;
+    --puesto-secundario: #86cfa7;
+    --puesto-foto: #203127;
+}
+
+[data-puesto="chanel-guau"] {
+    --puesto-fondo: #271820;
+    --puesto-panel: #432c3a;
+    --puesto-acento: #ffc0d9;
+    --puesto-secundario: #e9a6c9;
+    --puesto-foto: #34232f;
+}
+
+[data-puesto="nike-16"] {
+    --puesto-fondo: #251b16;
+    --puesto-panel: #3b2b22;
+    --puesto-acento: #ffd0a1;
+    --puesto-secundario: #fb923c;
+    --puesto-foto: #30231c;
+}
+
+[data-puesto="adidas-altura"] {
+    --puesto-fondo: #15232e;
+    --puesto-panel: #263c4b;
+    --puesto-acento: #b8e1ff;
+    --puesto-secundario: #60a5fa;
+    --puesto-foto: #1d303d;
+}
+
+[data-puesto="corre-alcanza"] {
+    --puesto-fondo: #18251b;
+    --puesto-panel: #2c3d2b;
+    --puesto-acento: #dcf88f;
+    --puesto-secundario: #a3e635;
+    --puesto-foto: #213221;
+}
+
+/* Fondo de la tienda completa, sin afectar la portada de la feria. */
+.tema-tienda {
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top right, var(--puesto-panel), transparent 42rem),
+                var(--puesto-fondo);
+}
+.tema-tienda .portada-cholet {
+    background: linear-gradient(120deg, var(--puesto-fondo), var(--puesto-panel));
+    border-bottom-color: var(--puesto-secundario);
+}
+.tema-tienda .portada-cholet h1 span,
+.tema-tienda .etiqueta-alta,
+.tema-tienda .contador-catalogo,
+.tema-tienda .titulo-bloque h2,
+.tema-tienda .pie-tarjeta strong,
+.tema-tienda .total {
+    color: var(--puesto-acento);
+}
+.tema-tienda .tag-pieza,
+.tema-tienda .pie-tarjeta span {
+    color: var(--puesto-secundario);
+}
+.tema-tienda .badge-andino,
+.tema-tienda .btn-llevar {
+    color: #120e1c;
+    background: var(--puesto-secundario);
+}
+.tema-tienda .btn-llevar:hover { background: var(--puesto-acento); }
+.tema-tienda .btn-bolsa { background: var(--puesto-acento); border-color: var(--puesto-secundario); }
+.tema-tienda .volver { color: var(--puesto-acento); border-color: var(--puesto-secundario); background: var(--puesto-panel); }
+.tema-tienda .volver:hover { color: #120e1c; background: var(--puesto-acento); }
+.tema-tienda .tarjeta-figura {
+    background: var(--puesto-panel);
+    border-color: #ffffff24;
+}
+.tema-tienda .tarjeta-figura.destacada {
+    border: 3px solid transparent;
+    background: linear-gradient(var(--puesto-panel), var(--puesto-panel)) padding-box,
+                linear-gradient(120deg, var(--puesto-acento), var(--puesto-secundario)) border-box;
+}
+.tema-tienda .lienzo-svg,
+.tema-tienda .sin-foto {
+    background: radial-gradient(ellipse at center, var(--puesto-panel), var(--puesto-foto));
+}
+.tema-tienda dialog {
+    background: var(--puesto-panel);
+    border-color: var(--puesto-secundario);
+}
+.tema-tienda .modal-head h2 { color: var(--puesto-acento); }
+.tema-tienda .modal-head button,
+.tema-tienda #vaciar,
+.tema-tienda .quitar { background: var(--puesto-fondo); }
+.tema-tienda footer { background: var(--puesto-fondo); }
+
+/* Portadas de los puestos: se conservan las fotos originales. */
+.categoria[data-puesto] { background: var(--puesto-panel); }
+.categoria[data-puesto]:hover,
+.categoria[data-puesto]:focus-visible {
+    border-color: var(--puesto-secundario);
+    box-shadow: 0 0 0 1px var(--puesto-acento);
+}
+.categoria[data-puesto]:hover .contenido h3,
+.categoria[data-puesto]:focus-visible .contenido h3,
+.categoria[data-puesto] .entrar { color: var(--puesto-acento); }
+
+/* Fondo alternativo mientras se agregan las fotos de portada. */
+.foto-puesto-vacia {
+    background: repeating-linear-gradient(135deg, transparent 0 18px, #ffffff08 18px 20px),
+                radial-gradient(ellipse at 70% 20%, var(--puesto-panel), var(--puesto-fondo));
+    color: var(--puesto-acento);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    text-align: center;
+    padding: 1rem;
+    overflow: hidden;
+    min-width: 0;
+}
+.foto-puesto-vacia span { font-size: .75rem; letter-spacing: .15em; }
+.foto-puesto-vacia strong { font-family: 'Chakra Petch', sans-serif; font-size: clamp(1rem, 2.5vw, 1.8rem); }
+.foto-puesto-vacia small { color: #e6e0e9; font-size: .75rem; }
+.categoria .foto-slider.foto-puesto-vacia {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    justify-content: flex-start;
+    padding-top: 2rem;
+}
+.categoria .foto-slider.foto-puesto-vacia strong { display: none; }
+
+/* Navegación y carrito general: disponibles en todas las páginas. */
+.navegacion-general {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .65rem;
+    padding: .7rem 5%;
+    background: #1d162e;
+    border-bottom: 1px solid #ffffff30;
+}
+.acciones-nav { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; }
+.origen-producto { color: #cfc7de !important; }
+.tema-tienda .btn-llevar {
+    display: block;
+    min-height: 44px;
+    width: 100%;
+    background: var(--puesto-secundario, #facc15);
+    color: #120e1c;
+    border: 1px solid var(--puesto-acento, #facc15);
+}
+/* CONTACTO: portada y formulario de registro de una tienda. */
+.contacto-registro {
+    min-height: 80vh;
+    padding: 2.6rem 3% 3.5rem;
+    background: radial-gradient(ellipse at 95% 5%, #ec489922, transparent 46%),
+                radial-gradient(ellipse at 0% 85%, #06b6d419, transparent 55%), #120e1c;
+}
+.contacto-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: start;
+    max-width: 1750px;
+    margin: 0 auto;
+}
+.contacto-presentacion { min-width: 0; }
+.contacto-presentacion h1 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: clamp(2.3rem, 4.9vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.06;
+    color: #fff;
+    margin: .7rem 0 1.5rem;
+    overflow-wrap: break-word;
+}
+.contacto-presentacion h1 span { color: #ec4899; }
+.contacto-intro { max-width: 800px; color: #d6cfe6; font-size: clamp(1rem, 1.3vw, 1.25rem); line-height: 1.65; }
+.contacto-equipo { margin-top: 3rem; max-width: 800px; }
+.contacto-ayuda { color: #d6cfe6; margin-bottom: 1.1rem; }
+.contactos-grid { display: grid; grid-template-columns: 1fr; gap: .8rem; }
+.contacto-tarjeta {
+    background: #1d162ed9;
+    border: 1px solid #ffffff30;
+    padding: 1.1rem 1.25rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .4rem 1rem;
+    align-items: center;
+}
+.contacto-tarjeta.seleccionado { border-color: #facc15; }
+.contacto-tarjeta h3 { font-size: 1rem; color: #fde047; overflow-wrap: anywhere; }
+.contacto-tarjeta p { color: #e0d7ed; grid-column: 1; }
+.contacto-acciones { grid-column: 2; grid-row: 1 / 3; display: flex; flex-wrap: wrap; gap: .5rem; }
+.contacto-whatsapp, .contacto-elegir {
+    display: inline-block;
+    padding: .65rem .85rem;
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid #22d3ee80;
+    background: #22d3ee13;
+    color: #67e8f9;
+}
+.contacto-elegir[aria-pressed="true"] { border-color: #facc15; color: #fde047; }
+.contacto-whatsapp { background: #86efac; color: #102819; border-color: #86efac; }
+.contacto-whatsapp:hover { background: #bbf7d0; }
+.contacto-elegir:hover { background: #22d3ee26; }
+.solicitud-puesto {
+    width: 100%; min-width: 0;
+    display: grid;
+    gap: 1rem;
+    padding: clamp(1.25rem, 2.3vw, 2.5rem);
+    background: #1d162e;
+    border: 1px solid #ec4899;
+}
+.contacto-titulo-form { margin: 0 0 .3rem; padding-bottom: 1rem; }
+.solicitud-puesto h2 { color: #fde047; }
+.solicitud-puesto label { display: grid; gap: .45rem; font-weight: 700; font-size: .95rem; min-width: 0; }
+.solicitud-puesto input, .solicitud-puesto select, .solicitud-puesto textarea {
+    width: 100%; min-width: 0;
+    padding: .8rem .85rem;
+    min-height: 48px;
+    background: #120e1c;
+    color: #f8f5ff;
+    border: 1px solid #ffffff45;
+    border-radius: 0;
+    font: inherit;
+    font-weight: 500;
+}
+.solicitud-puesto input::placeholder, .solicitud-puesto textarea::placeholder { color: #aaa2b7; }
+.solicitud-puesto input:focus, .solicitud-puesto select:focus, .solicitud-puesto textarea:focus { outline: 2px solid #22d3ee; outline-offset: 2px; }
+.solicitud-puesto textarea { resize: vertical; }
+.contacto-enviar {
+    background: #facc15; color: #120e1c;
+    border: 2px solid #ec4899;
+    min-height: 48px; padding: .8rem 1rem;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700; text-transform: uppercase;
+    cursor: pointer;
+}
+.contacto-enviar:hover { background: #fde047; }
+.solicitud-puesto .aviso { margin: 0; }
+.contacto-error { color: #fda4af; font-weight: 600; }
+@media (max-width: 1250px) {
+    .contacto-tarjeta { grid-template-columns: 1fr; }
+    .contacto-acciones { grid-column: 1; grid-row: auto; }
+}
+@media (max-width: 800px) {
+    .contacto-layout { grid-template-columns: 1fr; }
+    .contacto-registro { padding: 1.5rem 5% 2rem; }
+    .contacto-equipo { margin-top: 1.8rem; }
+    .navegacion-general { position: static; }
+}
+
+button { font: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #22d3ee; outline-offset: 3px; }
+@media(max-width: 480px){.acciones-nav{width:100%;} .acciones-nav .volver,.acciones-nav .btn-bolsa{max-width:100%;white-space:normal;} .hero-tienda > div,.malla-figuras > *, .contacto-layout > *{min-width:0;} .portada-cholet h1,.contacto-presentacion h1{overflow-wrap:anywhere;} dialog{max-width:calc(100% - 24px);} .linea{flex-wrap:wrap;}}

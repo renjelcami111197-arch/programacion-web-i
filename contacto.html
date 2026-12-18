@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120e1c">
+  <title>Registra tu tienda | Feria 16 de Julio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="puesto-andino">
+  <nav class="navegacion-general" aria-label="Navegación principal">
+    <a class="volver" href="index.html">Inicio · Feria 16</a>
+    <div class="acciones-nav">
+      <a class="volver" href="contacto.html" aria-current="page">Contacto · Solicitar puesto</a>
+      <button id="abrir-carrito" class="btn-bolsa" type="button">Carrito general (<span id="contador">0</span>)</button>
+    </div>
+  </nav>
+  <div class="wiphala" aria-hidden="true"></div>
+<div class="franja-aguayo"><span>CONTACTO · EL ALTO / LA PAZ</span><span>¡TU PUESTO TAMBIÉN PUEDE ESTAR AQUÍ!</span></div>
+<div class="guarda-andina" aria-hidden="true"></div><main class="contacto-registro"><div class="contacto-layout"><div class="contacto-presentacion"><header><p class="etiqueta-alta">HAZ CRECER TU NEGOCIO · LA 16</p><h1>CONTÁCTANOS<br><span>REGISTRA TU TIENDA</span></h1><p class="contacto-intro">Que tu negocio tenga más visitas que el perfil de tu ex. ¡Súmate a la feria digital, caserito!<br>Completa tus datos para preparar tu solicitud de registro. Los campos son obligatorios, salvo la descripción.</p></header><section class="contacto-equipo" aria-labelledby="titulo-equipo"><div class="titulo-bloque"><span class="badge-andino">EL EQUIPO</span><h2 id="titulo-equipo">¿A quién contactar?</h2></div><p class="contacto-ayuda">Elige a un integrante para recibir tu solicitud o escríbele directamente si tienes alguna consulta.</p><div class="contactos-grid"><article class="contacto-tarjeta"><h3>Michaels Jeferson Mendoza Zenteno</h3><p>+591 73508242</p><div class="contacto-acciones"><button type="button" class="contacto-elegir" aria-pressed="false" data-destino="73508242">Elegir integrante</button><a class="contacto-whatsapp" href="https://wa.me/59173508242?text=Hola%2C%20quiero%20consultar%20c%C3%B3mo%20agregar%20un%20puesto%20a%20la%20Feria%2016%20de%20Julio." target="_blank" rel="noopener noreferrer">WhatsApp</a></div></article>
+<article class="contacto-tarjeta"><h3>Einar Amilkar Chauca Gironda</h3><p>+591 77557929</p><div class="contacto-acciones"><button type="button" class="contacto-elegir" aria-pressed="false" data-destino="77557929">Elegir integrante</button><a class="contacto-whatsapp" href="https://wa.me/59177557929?text=Hola%2C%20quiero%20consultar%20c%C3%B3mo%20agregar%20un%20puesto%20a%20la%20Feria%2016%20de%20Julio." target="_blank" rel="noopener noreferrer">WhatsApp</a></div></article>
+<article class="contacto-tarjeta"><h3>Maria Camila Renjel Alafaro</h3><p>+591 61131218</p><div class="contacto-acciones"><button type="button" class="contacto-elegir" aria-pressed="false" data-destino="61131218">Elegir integrante</button><a class="contacto-whatsapp" href="https://wa.me/59161131218?text=Hola%2C%20quiero%20consultar%20c%C3%B3mo%20agregar%20un%20puesto%20a%20la%20Feria%2016%20de%20Julio." target="_blank" rel="noopener noreferrer">WhatsApp</a></div></article></div></section></div>
+<form class="solicitud-puesto"><div class="titulo-bloque contacto-titulo-form"><span class="badge-andino">NUEVO PUESTO</span><h2>TUS DATOS</h2></div>
+<label>Nombre<input name="nombre" required maxlength="100" autocomplete="given-name" placeholder="Tu nombre"></label>
+<label>Apellido<input name="apellido" required maxlength="100" autocomplete="family-name" placeholder="Tu apellido"></label>
+<label>Correo electrónico<input name="correo" type="email" required maxlength="254" autocomplete="email" placeholder="correo@ejemplo.com"></label>
+<label>Nombre de la tienda<input name="puesto" required maxlength="100" autocomplete="organization" placeholder="Nombre de tu puesto"></label>
+<label>Cargo<select name="cargo" required><option value="" disabled selected>Selecciona una opción</option><option>Propietario/a</option><option>Administrador/a</option><option>Gerente</option><option>Representante</option><option>Emprendedor/a</option><option>Otro</option></select></label>
+<label>Número de empleados<select name="empleados" required><option value="" disabled selected>Selecciona una opción</option><option>Solo yo</option><option value="2 a 5">2 a 5 empleados</option><option value="6 a 10">6 a 10 empleados</option><option value="11 a 20">11 a 20 empleados</option><option value="Más de 20">Más de 20 empleados</option></select></label>
+<label>Sector<select name="sector" required><option value="" disabled selected>Selecciona un sector</option><option>Esotérica</option><option>Figuras y coleccionables</option><option>Tecnología</option><option>Ropa</option><option>Tenis</option><option value="nuevo">Proponer un sector nuevo</option></select></label>
+<label id="campo-sector-nuevo" hidden>Nombre del nuevo sector<input name="nuevoSector" disabled maxlength="100" placeholder="Ej. Gastronomía, Mascotas..."></label>
+<label>Descripción (opcional)<textarea name="descripcion" maxlength="1500" rows="4" placeholder="Cuéntanos qué vendes y cómo es tu negocio..."></textarea></label>
+<label>Integrante a contactar<select name="destino" required><option value="" disabled selected>Selecciona un integrante</option><option value="73508242">Michaels Jeferson Mendoza Zenteno · +591 73508242</option><option value="77557929">Einar Amilkar Chauca Gironda · +591 77557929</option><option value="61131218">Maria Camila Renjel Alafaro · +591 61131218</option></select></label>
+<p class="contacto-error" role="alert" hidden></p><button type="submit" class="contacto-enviar">Enviar solicitud por WhatsApp ↗</button><p class="aviso">Se abrirá WhatsApp con tus datos y la solicitud preparada. Revísala y envíala al integrante elegido. La tienda se incorporará únicamente después de la revisión del equipo.</p></form></div></main><footer>Feria 16 de Julio · El Alto, Bolivia · Proyecto de demostración</footer>
+  <dialog id="carrito" aria-labelledby="titulo-carrito">
+    <div class="modal-head"><h2 id="titulo-carrito">Carrito general de la feria</h2><button id="cerrar" type="button" aria-label="Cerrar carrito">✕</button></div>
+    <div id="lista">Tu carrito está vacío.</div>
+    <p class="total">Total: <strong id="total">Bs 0</strong></p>
+    <p class="aviso">Carrito de demostración. No procesa pagos.</p>
+    <button id="vaciar" type="button" disabled>Vaciar carrito</button>
+  </dialog>
+  <div id="mensaje" role="status" aria-live="polite"></div>
+  <noscript>Activa JavaScript para utilizar el carrito y el formulario.</noscript>
+  <script type="module" src="script.js"></script>
+</body>
+</html>

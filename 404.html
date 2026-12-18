@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120e1c">
+  <title>Puesto no encontrado | Feria 16 de Julio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="puesto-andino">
+  <nav class="navegacion-general" aria-label="Navegación principal">
+    <a class="volver" href="index.html">Inicio · Feria 16</a>
+    <div class="acciones-nav">
+      <a class="volver" href="contacto.html">Contacto · Solicitar puesto</a>
+      <button id="abrir-carrito" class="btn-bolsa" type="button">Carrito general (<span id="contador">0</span>)</button>
+    </div>
+  </nav>
+  <div class="wiphala" aria-hidden="true"></div>
+<div class="franja-aguayo"><span>FERIA 16 DE JULIO · EL ALTO / LA PAZ</span><span>¡PASE CASERITO, SU CONSULTA NO MOLESTA!</span></div>
+<div class="guarda-andina" aria-hidden="true"></div><main class="portada-cholet"><h1>Puesto no encontrado</h1><p class="intro-picante">Este caserito parece que se fue a otra calle.</p><br><a class="volver" href="index.html">← Volver a la feria</a></main><footer>Feria 16 de Julio · El Alto, Bolivia · Proyecto de demostración</footer>
+  <dialog id="carrito" aria-labelledby="titulo-carrito">
+    <div class="modal-head"><h2 id="titulo-carrito">Carrito general de la feria</h2><button id="cerrar" type="button" aria-label="Cerrar carrito">✕</button></div>
+    <div id="lista">Tu carrito está vacío.</div>
+    <p class="total">Total: <strong id="total">Bs 0</strong></p>
+    <p class="aviso">Carrito de demostración. No procesa pagos.</p>
+    <button id="vaciar" type="button" disabled>Vaciar carrito</button>
+  </dialog>
+  <div id="mensaje" role="status" aria-live="polite"></div>
+  <noscript>Activa JavaScript para utilizar el carrito y el formulario.</noscript>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
